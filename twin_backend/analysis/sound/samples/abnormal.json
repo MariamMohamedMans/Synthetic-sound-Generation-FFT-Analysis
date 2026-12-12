@@ -1,0 +1,9 @@
+{
+  "deviceId": "hive-01",
+  "timestampUtc": "2026-12-12T09:34:32Z",
+  "scenario": "abnormal",
+  "dominantFrequencyHz": 360.0,
+  "spectralEnergy": 0.072361,
+  "soundLevel": 68.64,
+  "soundStatus": "ABNORMAL"
+}

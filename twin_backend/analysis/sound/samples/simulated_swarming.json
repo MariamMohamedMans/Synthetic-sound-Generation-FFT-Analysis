@@ -1,0 +1,9 @@
+{
+  "deviceId": "hive-01",
+  "timestampUtc": "2026-12-12T09:34:33Z",
+  "scenario": "simulated_swarming",
+  "dominantFrequencyHz": 480.0,
+  "spectralEnergy": 0.165113,
+  "soundLevel": 72.19,
+  "soundStatus": "ABNORMAL"
+}
